@@ -72,6 +72,11 @@ Making Changes
 + Write unit tests that match behavioral changes, where the tests fail if the changes to the runtime are not applied. This may not always be possible but is a best practice.
 Unit tests are typically in the `src/test/java` directory.
 + Run a successful build using the default [Maven](https://maven.apache.org/) goal with `mvn`; that's `mvn` on the command line by itself.
++ To run tests with JaCoCo coverage locally:
+  ```sh
+  mvn clean verify
+  ```
+  Coverage reports are generated at `target/site/jacoco/index.html`. The build enforces minimum coverage thresholds (95% branch, 95% complexity) and will fail if they are not met.
 + Write a pull request description that is detailed enough to understand what the pull request does, how, and why.
 + Each commit in the pull request should have a meaningful subject line and body. Note that commits might be squashed by a maintainer on merge.
 

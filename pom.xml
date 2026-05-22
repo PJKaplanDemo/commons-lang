@@ -167,11 +167,11 @@
     <commons.jacoco.classRatio>0.98</commons.jacoco.classRatio>
     <commons.jacoco.instructionRatio>0.96</commons.jacoco.instructionRatio>
     <commons.jacoco.methodRatio>0.96</commons.jacoco.methodRatio>
-    <commons.jacoco.branchRatio>0.92</commons.jacoco.branchRatio>
+    <commons.jacoco.branchRatio>0.94</commons.jacoco.branchRatio>
     <commons.jacoco.lineRatio>0.96</commons.jacoco.lineRatio>
     <!-- GH CI Java 17 Ubuntu says 0.91 -->
     <!-- Local macOS Java 21 says 0.92 -->
-    <commons.jacoco.complexityRatio>0.91</commons.jacoco.complexityRatio>
+    <commons.jacoco.complexityRatio>0.93</commons.jacoco.complexityRatio>
     <commons.text.version>1.15.0</commons.text.version>
     <commons.io.version>2.22.0</commons.io.version>
   </properties>
